@@ -8,6 +8,7 @@ public class GitHandsOnApplication {
 
 	public static void main(String[] args) {
 		aaa;
+		aaa;
 		SpringApplication.run(GitHandsOnApplication.class, args);
 	}
 
