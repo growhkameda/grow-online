@@ -28,6 +28,8 @@ public class TaskController {
 
 	@GetMapping
 	public List<Task> getAllTasks() {
+		String s;
+		
 		return tasks;
 	}
 
